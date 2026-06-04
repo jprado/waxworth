@@ -1,0 +1,11 @@
+# Discogs API response cache (auto-generated, expires after 24 h)
+.discogs-cache.json
+
+# Dependencies
+node_modules/
+
+# Environment / secrets
+.env
+
+# Personal vinyl collection
+collection.json
